@@ -38,7 +38,7 @@ function Write-Log {
         }
     }
     process {
-        $Date = Get-Date -Format 'yyyy-MM-dd HH:mm:ss'
+        $Date = Get-Date -Format 'yyyy-MM-dd - HH:mm:ss'
         $Message = "$Date`t$Text"
         $Message | Out-File -FilePath $Path -Encoding utf8 -Append
         if ($WriteHost) {
